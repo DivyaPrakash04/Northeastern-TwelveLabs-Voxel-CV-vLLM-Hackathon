@@ -1,0 +1,8 @@
+/.env
+gitleaks_report*.json
+temp_push/
+ffmpeg_temp/
+*.pyc
+__pycache__/
+.venv/
+/.vscode/
